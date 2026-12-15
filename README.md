@@ -1,5 +1,8 @@
 # Agent Gateway
 
+[![CI](https://github.com/luiiz2/simulacao-hermes-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/luiiz2/simulacao-hermes-agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Transforma o **OpenCode** em um agente remoto sempre disponível, com a experiência de
 comandos do Hermes Agent — direto pelo **Telegram** (e Instagram Direct quando configurado).
 
@@ -54,8 +57,8 @@ Local/CLI ──────┘      │  · sessões        │      │  (serv
 ## Instalação
 
 ```bash
-git clone https://github.com/SEU-USUARIO/agent-gateway.git
-cd agent-gateway
+git clone https://github.com/luiiz2/simulacao-hermes-agent.git
+cd simulacao-hermes-agent
 npm install
 copy .env.example .env   # Linux/macOS: cp .env.example .env
 ```
@@ -155,7 +158,7 @@ update_id → autorização → dedup (60s) → comando local ou fila por conver
 
 ### Limitações honestas
 
-- O gateway roda enquanto o processo Windows estiver ativo. Os scripts iniciam/paralisam o processo; o watchdog verifica o OpenCode a cada 30s. Para 100% 24/7 com PC fechado, use um VPS
+- O gateway roda enquanto o processo Windows estiver ativo. Os scripts iniciam/encerram o processo; o watchdog verifica o OpenCode a cada 30s. Para 100% 24/7 com PC fechado, use um VPS
 - Quem tem acesso físico à máquina tem acesso ao `.env`
 - Instagram exige conta Meta Business aprovada + URL pública para webhook (ex.: túnel)
 
@@ -197,9 +200,9 @@ O gateway não tem nada fixo por máquina. Tudo que varia vive no `.env`:
 Checklist para um novo deploy:
 
 ```bash
-git clone … && cd agent-gateway && npm install
+git clone https://github.com/luiiz2/simulacao-hermes-agent.git && cd simulacao-hermes-agent && npm install
 cp .env.example .env      # preencha token + IDs
-node scripts/../src/gateway.mjs   # ou: npm start
+node src/gateway.mjs      # ou: npm start
 ```
 
 Descobrir os modelos disponíveis no SEU opencode:

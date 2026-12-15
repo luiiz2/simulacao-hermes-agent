@@ -1,1 +1,23 @@
-{"name":"agent-gateway","version":"1.0.0","type":"module","private":true,"engines":{"node":">=18.0.0"},"scripts":{"start":"node src/gateway.mjs","test":"node --test \"tests/*.test.mjs\""},"dependencies":{"@opencode-ai/sdk":"^1.18.23"}}
+{
+  "name": "agent-gateway",
+  "version": "1.0.0",
+  "description": "Gateway remoto Telegram/Instagram para o OpenCode com comandos slash estilo Hermes Agent, sessões persistentes, fallback de modelos e controle remoto do PC.",
+  "type": "module",
+  "private": true,
+  "author": "Luiz Artur",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luiiz2/simulacao-hermes-agent.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/gateway.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "@opencode-ai/sdk": "^1.18.23"
+  }
+}
